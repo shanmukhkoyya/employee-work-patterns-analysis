@@ -1,5 +1,7 @@
 <div align="center"><img src="assets/readme-hero.svg" width="100%" alt="Work patterns dashboard banner"/><h1>WORK PATTERNS / REPORT GALLERY</h1><p>POWER BI · 200 SAMPLE ACTIVITY RECORDS</p></div>
 
+[**Read the one-page project report (PDF)**](docs/Project_Report.pdf)
+
 ## Dashboard screenshot gallery
 | SCREENSHOT 01 | SCREENSHOT 02 |
 |---|---|
